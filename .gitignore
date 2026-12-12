@@ -1,0 +1,24 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+crash.*.log
+
+# .NET build files
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Secrets and local configuration
+.env
+.env.*
+appsettings.Development.json
+
+# IDE
+.idea/
+.vscode/
